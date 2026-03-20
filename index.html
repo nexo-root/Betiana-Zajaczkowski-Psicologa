@@ -1,0 +1,1282 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Carola Betiana Zajaczkowski – Licenciada en Psicología (MP 183). Psicóloga en Posadas, Misiones. Atención individual, ansiedad, depresión, trauma (EMDR), niños, adolescentes y adultos." />
+  <meta name="keywords" content="psicóloga Posadas Misiones, psicología Posadas, terapeuta Posadas, EMDR Misiones, ansiedad depresión Posadas, Carola Zajaczkowski psicóloga" />
+  <meta name="author" content="Carola Betiana Zajaczkowski" />
+  <meta property="og:title" content="Lic. Carola Betiana Zajaczkowski – Psicóloga en Posadas, Misiones" />
+  <meta property="og:description" content="Acompañamiento profesional para tu bienestar emocional. Psicoterapia, EMDR, ansiedad, depresión y más. Posadas, Misiones." />
+  <meta property="og:type" content="website" />
+  <title>Lic. Carola Betiana Zajaczkowski – Psicóloga en Posadas, Misiones</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+
+  <style>
+    /* ===== RESET & VARIABLES ===== */
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+    :root {
+      --beige:        #f5f0e8;
+      --beige-light:  #faf7f2;
+      --beige-mid:    #ede5d8;
+      --white:        #ffffff;
+      --gold:         #c9a96e;
+      --gold-light:   #e0c898;
+      --terracotta:   #c17f5a;
+      --terra-light:  #d9a888;
+      --warm-gray:    #8a7f74;
+      --dark:         #2e2820;
+      --text:         #4a3f35;
+      --text-light:   #7a6e65;
+      --font-serif:   'Cormorant Garamond', Georgia, serif;
+      --font-sans:    'Inter', system-ui, sans-serif;
+      --radius:       12px;
+      --radius-sm:    8px;
+      --transition:   0.4s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+      --shadow:       0 4px 32px rgba(46, 40, 32, 0.08);
+      --shadow-lg:    0 12px 48px rgba(46, 40, 32, 0.14);
+    }
+
+    html { scroll-behavior: smooth; font-size: 16px; }
+
+    body {
+      font-family: var(--font-sans);
+      background: var(--beige-light);
+      color: var(--text);
+      line-height: 1.7;
+      overflow-x: hidden;
+    }
+
+    /* ===== TYPOGRAPHY ===== */
+    h1, h2, h3, h4 { font-family: var(--font-serif); font-weight: 400; line-height: 1.25; }
+    h1 { font-size: clamp(2.4rem, 6vw, 4.2rem); }
+    h2 { font-size: clamp(2rem, 4vw, 3rem); }
+    h3 { font-size: clamp(1.3rem, 2.5vw, 1.7rem); }
+    p  { font-size: clamp(0.95rem, 1.5vw, 1.05rem); }
+
+    a { text-decoration: none; color: inherit; }
+    img { display: block; max-width: 100%; }
+
+    /* ===== SCROLL ANIMATIONS ===== */
+    .reveal {
+      opacity: 0;
+      transform: translateY(36px);
+      transition: opacity 0.75s ease, transform 0.75s ease;
+    }
+    .reveal.visible { opacity: 1; transform: translateY(0); }
+    .reveal-left  { opacity: 0; transform: translateX(-40px); transition: opacity 0.75s ease, transform 0.75s ease; }
+    .reveal-left.visible { opacity: 1; transform: translateX(0); }
+    .reveal-right { opacity: 0; transform: translateX(40px);  transition: opacity 0.75s ease, transform 0.75s ease; }
+    .reveal-right.visible { opacity: 1; transform: translateX(0); }
+
+    .stagger > * { opacity: 0; transform: translateY(28px); transition: opacity 0.65s ease, transform 0.65s ease; }
+    .stagger.visible > *:nth-child(1) { opacity: 1; transform: none; transition-delay: 0.05s; }
+    .stagger.visible > *:nth-child(2) { opacity: 1; transform: none; transition-delay: 0.15s; }
+    .stagger.visible > *:nth-child(3) { opacity: 1; transform: none; transition-delay: 0.25s; }
+    .stagger.visible > *:nth-child(4) { opacity: 1; transform: none; transition-delay: 0.35s; }
+    .stagger.visible > *:nth-child(5) { opacity: 1; transform: none; transition-delay: 0.45s; }
+    .stagger.visible > *:nth-child(6) { opacity: 1; transform: none; transition-delay: 0.55s; }
+
+    /* ===== LAYOUT HELPERS ===== */
+    .container { max-width: 1120px; margin: 0 auto; padding: 0 24px; }
+    .section   { padding: 96px 0; }
+    .section--alt { background: var(--white); }
+    .section--warm { background: var(--beige-mid); }
+
+    .divider {
+      width: 60px; height: 2px;
+      background: linear-gradient(90deg, var(--gold), var(--terracotta));
+      margin: 20px auto 0;
+      border-radius: 2px;
+    }
+    .divider--left { margin-left: 0; }
+
+    .section-label {
+      font-family: var(--font-sans);
+      font-size: 0.72rem;
+      font-weight: 600;
+      letter-spacing: 0.2em;
+      text-transform: uppercase;
+      color: var(--gold);
+      display: block;
+      margin-bottom: 12px;
+    }
+
+    /* ===== BUTTONS ===== */
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+      padding: 14px 28px;
+      border-radius: 50px;
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 500;
+      letter-spacing: 0.03em;
+      cursor: pointer;
+      border: none;
+      transition: transform var(--transition), box-shadow var(--transition), background var(--transition);
+    }
+    .btn:hover { transform: translateY(-2px); }
+
+    .btn-primary {
+      background: linear-gradient(135deg, var(--gold), var(--terracotta));
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(193, 127, 90, 0.35);
+    }
+    .btn-primary:hover { box-shadow: 0 8px 32px rgba(193, 127, 90, 0.5); }
+
+    .btn-outline {
+      background: transparent;
+      color: var(--text);
+      border: 1.5px solid var(--gold);
+    }
+    .btn-outline:hover { background: var(--gold); color: var(--white); box-shadow: 0 4px 20px rgba(201, 169, 110, 0.3); }
+
+    .btn-whatsapp {
+      background: #25d366;
+      color: var(--white);
+      box-shadow: 0 4px 20px rgba(37, 211, 102, 0.3);
+    }
+    .btn-whatsapp:hover { background: #1ebe5d; box-shadow: 0 8px 32px rgba(37, 211, 102, 0.45); }
+
+    .btn-outline-white {
+      background: transparent;
+      color: var(--white);
+      border: 1.5px solid rgba(255,255,255,0.6);
+    }
+    .btn-outline-white:hover { background: rgba(255,255,255,0.15); border-color: var(--white); }
+
+    /* ===== NAVBAR ===== */
+    .navbar {
+      position: fixed;
+      top: 0; left: 0; right: 0;
+      z-index: 100;
+      padding: 0 24px;
+      height: 70px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      transition: background var(--transition), box-shadow var(--transition), backdrop-filter var(--transition);
+    }
+    .navbar.scrolled {
+      background: rgba(250, 247, 242, 0.92);
+      backdrop-filter: blur(16px);
+      box-shadow: 0 2px 24px rgba(46, 40, 32, 0.08);
+    }
+
+    .nav-brand { font-family: var(--font-serif); font-size: 1.1rem; color: var(--white); transition: color var(--transition); }
+    .navbar.scrolled .nav-brand { color: var(--text); }
+
+    .nav-links { display: flex; align-items: center; gap: 32px; list-style: none; }
+    .nav-links a {
+      font-size: 0.85rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: rgba(255,255,255,0.85);
+      transition: color var(--transition);
+      position: relative;
+    }
+    .nav-links a::after {
+      content: '';
+      position: absolute; bottom: -3px; left: 0;
+      width: 0; height: 1.5px;
+      background: var(--gold);
+      transition: width var(--transition);
+    }
+    .nav-links a:hover::after { width: 100%; }
+    .nav-links a:hover { color: var(--gold); }
+    .navbar.scrolled .nav-links a { color: var(--text); }
+
+    .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 8px 20px;
+      background: linear-gradient(135deg, var(--gold), var(--terracotta));
+      color: var(--white) !important;
+      border-radius: 50px;
+      font-size: 0.82rem !important;
+      font-weight: 600 !important;
+      transition: box-shadow var(--transition), transform var(--transition) !important;
+    }
+    .nav-cta:hover { transform: translateY(-1px) !important; box-shadow: 0 4px 16px rgba(193,127,90,0.4) !important; }
+    .nav-cta::after { display: none !important; }
+
+    .hamburger { display: none; flex-direction: column; gap: 5px; cursor: pointer; padding: 4px; }
+    .hamburger span { display: block; width: 24px; height: 2px; background: var(--white); border-radius: 2px; transition: all var(--transition); }
+    .navbar.scrolled .hamburger span { background: var(--text); }
+    .hamburger.open span:nth-child(1) { transform: translateY(7px) rotate(45deg); }
+    .hamburger.open span:nth-child(2) { opacity: 0; transform: scaleX(0); }
+    .hamburger.open span:nth-child(3) { transform: translateY(-7px) rotate(-45deg); }
+
+    /* ===== HERO ===== */
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      align-items: center;
+      position: relative;
+      overflow: hidden;
+      background: linear-gradient(145deg, #2e2820 0%, #4a3f35 40%, #6b4f3a 70%, #8a6348 100%);
+    }
+
+    .hero-bg-pattern {
+      position: absolute; inset: 0;
+      background-image:
+        radial-gradient(ellipse at 20% 50%, rgba(201, 169, 110, 0.12) 0%, transparent 60%),
+        radial-gradient(ellipse at 80% 20%, rgba(193, 127, 90, 0.1) 0%, transparent 50%),
+        radial-gradient(ellipse at 60% 80%, rgba(201, 169, 110, 0.08) 0%, transparent 40%);
+    }
+
+    .hero-ornament {
+      position: absolute;
+      right: -80px; top: 50%;
+      transform: translateY(-50%);
+      width: 600px; height: 600px;
+      border: 1px solid rgba(201, 169, 110, 0.12);
+      border-radius: 50%;
+      pointer-events: none;
+    }
+    .hero-ornament::before {
+      content: '';
+      position: absolute; inset: 40px;
+      border: 1px solid rgba(201, 169, 110, 0.08);
+      border-radius: 50%;
+    }
+    .hero-ornament::after {
+      content: '';
+      position: absolute; inset: 80px;
+      border: 1px solid rgba(201, 169, 110, 0.06);
+      border-radius: 50%;
+    }
+
+    .hero-content {
+      position: relative; z-index: 2;
+      max-width: 760px;
+      padding: 120px 24px 80px;
+      margin: 0 auto;
+    }
+
+    .hero-eyebrow {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      font-size: 0.78rem;
+      font-weight: 500;
+      letter-spacing: 0.18em;
+      text-transform: uppercase;
+      color: var(--gold-light);
+      margin-bottom: 28px;
+      opacity: 0;
+      animation: fadeInUp 0.8s ease 0.3s forwards;
+    }
+    .hero-eyebrow span { width: 32px; height: 1px; background: var(--gold-light); }
+
+    .hero-title {
+      color: var(--white);
+      margin-bottom: 12px;
+      opacity: 0;
+      animation: fadeInUp 0.9s ease 0.5s forwards;
+    }
+    .hero-title em { color: var(--gold-light); font-style: italic; }
+
+    .hero-subtitle {
+      font-family: var(--font-sans);
+      font-size: 0.9rem;
+      font-weight: 400;
+      letter-spacing: 0.12em;
+      color: rgba(255,255,255,0.55);
+      text-transform: uppercase;
+      margin-bottom: 32px;
+      opacity: 0;
+      animation: fadeInUp 0.9s ease 0.65s forwards;
+    }
+
+    .hero-tagline {
+      font-family: var(--font-serif);
+      font-size: clamp(1.25rem, 2.5vw, 1.6rem);
+      font-weight: 300;
+      font-style: italic;
+      color: rgba(255,255,255,0.82);
+      border-left: 2px solid var(--gold);
+      padding-left: 20px;
+      margin-bottom: 52px;
+      max-width: 540px;
+      line-height: 1.6;
+      opacity: 0;
+      animation: fadeInUp 0.9s ease 0.8s forwards;
+    }
+
+    .hero-actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 16px;
+      opacity: 0;
+      animation: fadeInUp 0.9s ease 1s forwards;
+    }
+
+    .hero-badge {
+      position: absolute;
+      bottom: 40px; right: 40px;
+      background: rgba(255,255,255,0.07);
+      border: 1px solid rgba(255,255,255,0.14);
+      backdrop-filter: blur(12px);
+      border-radius: var(--radius);
+      padding: 16px 22px;
+      color: var(--white);
+      opacity: 0;
+      animation: fadeInUp 0.9s ease 1.2s forwards;
+    }
+    .hero-badge p { font-size: 0.78rem; color: rgba(255,255,255,0.6); margin-bottom: 2px; }
+    .hero-badge strong { font-family: var(--font-serif); font-size: 1.1rem; font-weight: 400; }
+
+    .hero-scroll {
+      position: absolute;
+      bottom: 36px; left: 50%;
+      transform: translateX(-50%);
+      display: flex; flex-direction: column; align-items: center; gap: 8px;
+      color: rgba(255,255,255,0.4);
+      font-size: 0.72rem;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      animation: bounce 2s ease-in-out infinite;
+    }
+    .hero-scroll svg { opacity: 0.5; }
+
+    @keyframes fadeInUp {
+      from { opacity: 0; transform: translateY(24px); }
+      to   { opacity: 1; transform: translateY(0); }
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateX(-50%) translateY(0); }
+      50%       { transform: translateX(-50%) translateY(8px); }
+    }
+
+    /* ===== SOBRE MÍ ===== */
+    .about-grid {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 80px;
+      align-items: center;
+    }
+
+    .about-visual {
+      position: relative;
+    }
+    .about-card {
+      background: var(--white);
+      border-radius: 24px;
+      padding: 48px 40px;
+      box-shadow: var(--shadow-lg);
+      position: relative;
+      overflow: hidden;
+    }
+    .about-card::before {
+      content: '';
+      position: absolute; top: 0; left: 0; right: 0;
+      height: 4px;
+      background: linear-gradient(90deg, var(--gold), var(--terracotta));
+    }
+    .about-card-quote {
+      font-family: var(--font-serif);
+      font-size: 4rem;
+      line-height: 0.8;
+      color: var(--gold-light);
+      opacity: 0.4;
+      margin-bottom: 12px;
+    }
+    .about-card-text {
+      font-family: var(--font-serif);
+      font-size: 1.15rem;
+      font-style: italic;
+      font-weight: 300;
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    .about-float {
+      position: absolute;
+      bottom: -24px; right: -24px;
+      background: linear-gradient(135deg, var(--gold), var(--terracotta));
+      color: var(--white);
+      border-radius: var(--radius);
+      padding: 18px 22px;
+      box-shadow: var(--shadow);
+    }
+    .about-float strong { display: block; font-family: var(--font-serif); font-size: 1.6rem; font-weight: 400; line-height: 1; }
+    .about-float span { font-size: 0.75rem; opacity: 0.85; }
+
+    .about-text h2 { margin-bottom: 8px; color: var(--dark); }
+    .about-text p { color: var(--text-light); margin-bottom: 20px; }
+
+    .about-tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 10px;
+      margin-top: 28px;
+    }
+    .tag {
+      display: inline-flex;
+      align-items: center;
+      gap: 6px;
+      padding: 6px 16px;
+      border-radius: 50px;
+      font-size: 0.82rem;
+      font-weight: 500;
+      background: var(--beige);
+      color: var(--text);
+      border: 1px solid var(--beige-mid);
+      transition: all var(--transition);
+    }
+    .tag:hover { background: var(--gold); color: var(--white); border-color: var(--gold); }
+    .tag svg { width: 14px; height: 14px; }
+
+    /* ===== SERVICIOS ===== */
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 28px;
+      margin-top: 56px;
+    }
+
+    .service-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 36px 30px;
+      box-shadow: var(--shadow);
+      border: 1px solid rgba(201, 169, 110, 0.15);
+      transition: transform var(--transition), box-shadow var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+    .service-card::after {
+      content: '';
+      position: absolute; bottom: 0; left: 0; right: 0;
+      height: 3px;
+      background: linear-gradient(90deg, var(--gold), var(--terracotta));
+      transform: scaleX(0);
+      transform-origin: left;
+      transition: transform var(--transition);
+    }
+    .service-card:hover { transform: translateY(-6px); box-shadow: var(--shadow-lg); }
+    .service-card:hover::after { transform: scaleX(1); }
+
+    .service-icon {
+      width: 52px; height: 52px;
+      border-radius: var(--radius-sm);
+      background: var(--beige);
+      display: flex; align-items: center; justify-content: center;
+      margin-bottom: 20px;
+      font-size: 1.5rem;
+    }
+
+    .service-card h3 { font-size: 1.2rem; margin-bottom: 10px; color: var(--dark); }
+    .service-card p  { font-size: 0.92rem; color: var(--text-light); line-height: 1.6; }
+
+    /* ===== EXPERIENCIA ===== */
+    .timeline {
+      position: relative;
+      padding-left: 36px;
+      margin-top: 52px;
+    }
+    .timeline::before {
+      content: '';
+      position: absolute; left: 8px; top: 8px; bottom: 8px;
+      width: 1.5px;
+      background: linear-gradient(180deg, var(--gold), var(--terracotta), transparent);
+    }
+
+    .timeline-item {
+      position: relative;
+      padding-bottom: 40px;
+    }
+    .timeline-item::before {
+      content: '';
+      position: absolute; left: -32px; top: 6px;
+      width: 12px; height: 12px;
+      border-radius: 50%;
+      background: var(--gold);
+      border: 2.5px solid var(--white);
+      box-shadow: 0 0 0 3px rgba(201, 169, 110, 0.25);
+    }
+
+    .timeline-label {
+      font-size: 0.75rem;
+      font-weight: 600;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+      color: var(--gold);
+      margin-bottom: 6px;
+    }
+    .timeline-item h3 { font-size: 1.15rem; color: var(--dark); margin-bottom: 6px; }
+    .timeline-item p  { font-size: 0.92rem; color: var(--text-light); }
+
+    /* ===== FORMACIÓN ===== */
+    .formation-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 24px;
+      margin-top: 52px;
+    }
+
+    .formation-card {
+      background: var(--white);
+      border-radius: var(--radius);
+      padding: 28px 26px;
+      box-shadow: var(--shadow);
+      display: flex;
+      gap: 18px;
+      align-items: flex-start;
+      border-left: 3px solid transparent;
+      border-image: linear-gradient(180deg, var(--gold), var(--terracotta)) 1;
+      transition: box-shadow var(--transition), transform var(--transition);
+    }
+    .formation-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-lg); }
+
+    .formation-icon {
+      width: 44px; height: 44px; flex-shrink: 0;
+      border-radius: 10px;
+      background: linear-gradient(135deg, var(--beige), var(--beige-mid));
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.3rem;
+    }
+    .formation-card h4 { font-family: var(--font-serif); font-size: 1.05rem; color: var(--dark); margin-bottom: 4px; }
+    .formation-card p  { font-size: 0.85rem; color: var(--text-light); }
+
+    /* ===== CONTACTO ===== */
+    .contact-grid {
+      display: grid;
+      grid-template-columns: 1fr 1.2fr;
+      gap: 64px;
+      align-items: start;
+      margin-top: 52px;
+    }
+
+    .contact-info h3 { font-size: 1.5rem; margin-bottom: 24px; color: var(--dark); }
+
+    .contact-item {
+      display: flex;
+      align-items: flex-start;
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .contact-item-icon {
+      width: 44px; height: 44px; flex-shrink: 0;
+      border-radius: 10px;
+      background: var(--beige);
+      display: flex; align-items: center; justify-content: center;
+      font-size: 1.1rem;
+    }
+    .contact-item h4 { font-family: var(--font-sans); font-size: 0.82rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.08em; color: var(--warm-gray); margin-bottom: 2px; }
+    .contact-item p, .contact-item a { font-size: 0.95rem; color: var(--text); }
+    .contact-item a:hover { color: var(--gold); }
+
+    .contact-wa {
+      margin-top: 32px;
+      padding: 24px;
+      background: linear-gradient(135deg, #25d366 0%, #1ebe5d 100%);
+      border-radius: var(--radius);
+      color: var(--white);
+      text-align: center;
+    }
+    .contact-wa p { font-size: 0.88rem; opacity: 0.9; margin-bottom: 12px; }
+
+    .contact-form {
+      background: var(--white);
+      border-radius: 20px;
+      padding: 40px;
+      box-shadow: var(--shadow-lg);
+    }
+    .contact-form h3 { font-size: 1.5rem; margin-bottom: 28px; color: var(--dark); }
+
+    .form-row { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+
+    .form-group { margin-bottom: 20px; }
+    .form-group label {
+      display: block;
+      font-size: 0.82rem;
+      font-weight: 500;
+      letter-spacing: 0.04em;
+      color: var(--warm-gray);
+      text-transform: uppercase;
+      margin-bottom: 8px;
+    }
+    .form-group input,
+    .form-group textarea {
+      width: 100%;
+      padding: 13px 16px;
+      background: var(--beige-light);
+      border: 1.5px solid var(--beige-mid);
+      border-radius: var(--radius-sm);
+      font-family: var(--font-sans);
+      font-size: 0.95rem;
+      color: var(--text);
+      transition: border-color var(--transition), box-shadow var(--transition);
+      outline: none;
+      resize: vertical;
+    }
+    .form-group input:focus,
+    .form-group textarea:focus {
+      border-color: var(--gold);
+      box-shadow: 0 0 0 3px rgba(201, 169, 110, 0.15);
+    }
+    .form-group textarea { min-height: 130px; }
+
+    .form-submit { width: 100%; justify-content: center; font-size: 0.95rem; padding: 16px; }
+
+    .form-notice {
+      margin-top: 14px;
+      font-size: 0.8rem;
+      color: var(--text-light);
+      text-align: center;
+    }
+
+    /* ===== MAPA ===== */
+    .map-section { padding: 0; }
+    .map-container { position: relative; }
+    .map-overlay {
+      background: var(--white);
+      box-shadow: var(--shadow-lg);
+      border-radius: var(--radius);
+      padding: 28px 32px;
+      position: absolute;
+      top: 40px; left: 40px;
+      z-index: 10;
+      max-width: 300px;
+    }
+    .map-overlay h3 { font-size: 1.3rem; color: var(--dark); margin-bottom: 8px; }
+    .map-overlay p  { font-size: 0.9rem; color: var(--text-light); }
+    .map-overlay .map-pin {
+      display: inline-flex; align-items: center; gap: 6px;
+      font-size: 0.82rem; font-weight: 600;
+      color: var(--terracotta);
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      margin-bottom: 10px;
+    }
+    .map-frame {
+      width: 100%;
+      height: 420px;
+      border: none;
+      border-radius: var(--radius);
+      display: block;
+    }
+
+    /* ===== CTA FINAL ===== */
+    .cta-section {
+      background: linear-gradient(135deg, #2e2820 0%, #4a3f35 50%, #6b4f3a 100%);
+      text-align: center;
+      padding: 100px 24px;
+      position: relative;
+      overflow: hidden;
+    }
+    .cta-section::before {
+      content: '';
+      position: absolute; inset: 0;
+      background: radial-gradient(ellipse at center, rgba(201, 169, 110, 0.1) 0%, transparent 70%);
+    }
+    .cta-section h2 { color: var(--white); font-size: clamp(2rem, 4vw, 3rem); margin-bottom: 16px; }
+    .cta-section h2 em { color: var(--gold-light); font-style: italic; }
+    .cta-section p  { color: rgba(255,255,255,0.65); font-size: 1.05rem; max-width: 520px; margin: 0 auto 44px; }
+    .cta-actions { display: flex; flex-wrap: wrap; gap: 16px; justify-content: center; }
+    .cta-divider { width: 60px; height: 1.5px; background: linear-gradient(90deg, transparent, var(--gold-light), transparent); margin: 24px auto; }
+
+    /* ===== FOOTER ===== */
+    .footer {
+      background: var(--dark);
+      color: rgba(255,255,255,0.55);
+      padding: 40px 24px;
+      text-align: center;
+    }
+    .footer-logo { font-family: var(--font-serif); font-size: 1.3rem; color: rgba(255,255,255,0.8); margin-bottom: 8px; }
+    .footer p { font-size: 0.82rem; }
+    .footer a { color: var(--gold-light); transition: color var(--transition); }
+    .footer a:hover { color: var(--white); }
+
+    /* ===== FLOATING WA ===== */
+    .wa-float {
+      position: fixed;
+      bottom: 28px; right: 28px;
+      z-index: 200;
+      width: 58px; height: 58px;
+      border-radius: 50%;
+      background: #25d366;
+      color: var(--white);
+      display: flex; align-items: center; justify-content: center;
+      box-shadow: 0 4px 24px rgba(37, 211, 102, 0.45);
+      transition: transform var(--transition), box-shadow var(--transition);
+    }
+    .wa-float:hover { transform: scale(1.1); box-shadow: 0 8px 32px rgba(37, 211, 102, 0.6); }
+    .wa-float svg { width: 28px; height: 28px; }
+
+    /* ===== MOBILE NAV ===== */
+    .mobile-nav {
+      display: none;
+      position: fixed;
+      top: 70px; left: 0; right: 0;
+      background: rgba(250, 247, 242, 0.97);
+      backdrop-filter: blur(20px);
+      z-index: 99;
+      padding: 20px 24px 28px;
+      box-shadow: 0 8px 32px rgba(46, 40, 32, 0.1);
+      flex-direction: column;
+      gap: 4px;
+    }
+    .mobile-nav.open { display: flex; }
+    .mobile-nav a {
+      padding: 14px 0;
+      border-bottom: 1px solid var(--beige-mid);
+      font-size: 0.95rem;
+      color: var(--text);
+      display: flex; align-items: center; justify-content: space-between;
+    }
+    .mobile-nav a:last-child { border-bottom: none; }
+
+    /* ===== RESPONSIVE ===== */
+    @media (max-width: 900px) {
+      .about-grid    { grid-template-columns: 1fr; gap: 48px; }
+      .about-visual  { order: -1; }
+      .contact-grid  { grid-template-columns: 1fr; }
+      .nav-links     { display: none; }
+      .hamburger     { display: flex; }
+      .hero-badge    { display: none; }
+    }
+
+    @media (max-width: 600px) {
+      .section        { padding: 72px 0; }
+      .form-row       { grid-template-columns: 1fr; }
+      .contact-form   { padding: 28px 20px; }
+      .map-overlay    { position: static; max-width: 100%; border-radius: var(--radius) var(--radius) 0 0; box-shadow: none; }
+      .hero-actions   { flex-direction: column; align-items: flex-start; }
+      .about-float    { bottom: -12px; right: -12px; }
+      .services-grid  { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+
+<!-- FLOATING WHATSAPP -->
+<a class="wa-float" href="https://wa.me/5493764370629" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+  <svg viewBox="0 0 24 24" fill="currentColor" xmlns="http://www.w3.org/2000/svg">
+    <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/>
+  </svg>
+</a>
+
+<!-- NAVBAR -->
+<nav class="navbar" id="navbar">
+  <a href="#inicio" class="nav-brand">Lic. Carola Zajaczkowski</a>
+  <ul class="nav-links">
+    <li><a href="#sobre-mi">Sobre mí</a></li>
+    <li><a href="#servicios">Servicios</a></li>
+    <li><a href="#experiencia">Experiencia</a></li>
+    <li><a href="#formacion">Formación</a></li>
+    <li><a href="#contacto" class="nav-cta">Solicitar turno</a></li>
+  </ul>
+  <button class="hamburger" id="hamburger" aria-label="Menú" aria-expanded="false">
+    <span></span><span></span><span></span>
+  </button>
+</nav>
+
+<!-- MOBILE NAV -->
+<div class="mobile-nav" id="mobileNav" role="navigation">
+  <a href="#sobre-mi"   onclick="closeMobileNav()">Sobre mí</a>
+  <a href="#servicios"  onclick="closeMobileNav()">Servicios</a>
+  <a href="#experiencia" onclick="closeMobileNav()">Experiencia</a>
+  <a href="#formacion"  onclick="closeMobileNav()">Formación</a>
+  <a href="#contacto"   onclick="closeMobileNav()">Solicitar turno →</a>
+</div>
+
+<!-- ===== HERO ===== -->
+<section class="hero" id="inicio">
+  <div class="hero-bg-pattern"></div>
+  <div class="hero-ornament"></div>
+
+  <div class="hero-content">
+    <div class="hero-eyebrow">
+      <span></span>
+      Psicóloga en Posadas, Misiones
+      <span></span>
+    </div>
+
+    <h1 class="hero-title">
+      Carola Betiana<br>
+      <em>Zajaczkowski</em>
+    </h1>
+
+    <p class="hero-subtitle">Licenciada en Psicología &nbsp;·&nbsp; MP 183</p>
+
+    <p class="hero-tagline">
+      "Acompañamiento profesional para tu bienestar emocional"
+    </p>
+
+    <div class="hero-actions">
+      <a href="#contacto" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Solicitar turno
+      </a>
+      <a href="https://wa.me/5493764370629" target="_blank" rel="noopener" class="btn btn-outline-white">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Contactar por WhatsApp
+      </a>
+    </div>
+  </div>
+
+  <div class="hero-badge">
+    <p>Matrícula Profesional</p>
+    <strong>MP 183 – Misiones</strong>
+  </div>
+
+  <div class="hero-scroll" aria-hidden="true">
+    <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 5v14M5 12l7 7 7-7"/></svg>
+  </div>
+</section>
+
+<!-- ===== SOBRE MÍ ===== -->
+<section class="section section--alt" id="sobre-mi">
+  <div class="container">
+    <div class="about-grid">
+
+      <div class="about-visual reveal-left">
+        <div class="about-card">
+          <div class="about-card-quote">"</div>
+          <p class="about-card-text">
+            Creo profundamente en la capacidad de cada persona para sanar, crecer y encontrar su propio bienestar. Mi tarea es acompañar ese camino con escucha genuina, presencia y herramientas concretas.
+          </p>
+        </div>
+        <div class="about-float">
+          <strong>+15</strong>
+          <span>años de experiencia</span>
+        </div>
+      </div>
+
+      <div class="about-text">
+        <div class="reveal">
+          <span class="section-label">Sobre la profesional</span>
+          <h2>Una psicóloga comprometida con tu bienestar</h2>
+          <div class="divider divider--left"></div>
+        </div>
+        <div class="reveal" style="transition-delay: 0.1s">
+          <p style="margin-top: 28px;">
+            Soy Carola Betiana Zajaczkowski, Licenciada en Psicología egresada de la Universidad Argentina John F. Kennedy. Me dedico a la atención clínica de personas en todas las etapas de la vida, con especial énfasis en el trabajo con niños, adolescentes, adultos y familias.
+          </p>
+          <p>
+            A lo largo de mi trayectoria profesional trabajé en instituciones públicas y privadas de Misiones, integrando equipos interdisciplinarios junto a profesionales del derecho, la medicina y el trabajo social. Esa experiencia me dio una visión amplia e integral del ser humano.
+          </p>
+          <p>
+            Mi enfoque integra distintas corrientes terapéuticas —la psicoterapia cognitiva, la psicología positiva y el EMDR— junto a prácticas corporales como el yoga y la danza terapia, porque entiendo que el cuerpo y la mente se sanan juntos.
+          </p>
+        </div>
+        <div class="about-tags stagger reveal" style="transition-delay: 0.2s">
+          <span class="tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Psicoterapia
+          </span>
+          <span class="tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            EMDR
+          </span>
+          <span class="tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Psicología Positiva
+          </span>
+          <span class="tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Danza Terapia
+          </span>
+          <span class="tag">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z"/></svg>
+            Yoga
+          </span>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- ===== SERVICIOS ===== -->
+<section class="section" id="servicios">
+  <div class="container">
+    <div class="reveal" style="text-align: center;">
+      <span class="section-label">Servicios</span>
+      <h2>¿En qué puedo ayudarte?</h2>
+      <div class="divider"></div>
+      <p style="max-width: 560px; margin: 20px auto 0; color: var(--text-light);">
+        Ofrezco un espacio terapéutico seguro, confidencial y personalizado para acompañarte en tu proceso de cambio y crecimiento.
+      </p>
+    </div>
+
+    <div class="services-grid stagger">
+      <div class="service-card">
+        <div class="service-icon">🧠</div>
+        <h3>Psicoterapia individual</h3>
+        <p>Atención personalizada para adultos, adolescentes y niños, con abordaje cognitivo e integrativo adaptado a cada etapa vital.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🌿</div>
+        <h3>Ansiedad y depresión</h3>
+        <p>Intervención especializada para reducir síntomas, recuperar el equilibrio emocional y desarrollar herramientas de autocuidado.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">✨</div>
+        <h3>Trauma – EMDR</h3>
+        <p>Tratamiento del trauma con EMDR, una técnica validada científicamente para el procesamiento de experiencias dolorosas y su integración.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">👨‍👩‍👧</div>
+        <h3>Orientación familiar</h3>
+        <p>Acompañamiento a familias en situaciones de conflicto, cambio o crisis, promoviendo la comunicación y el vínculo saludable.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">🌱</div>
+        <h3>Niños y adolescentes</h3>
+        <p>Atención especializada en las distintas etapas del desarrollo, con herramientas lúdicas y adaptadas a cada edad y contexto.</p>
+      </div>
+      <div class="service-card">
+        <div class="service-icon">💛</div>
+        <h3>Bienestar y crecimiento personal</h3>
+        <p>Desde la psicología positiva, trabajo en el fortalecimiento de recursos internos, la autoestima y la calidad de vida.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== EXPERIENCIA ===== -->
+<section class="section section--warm" id="experiencia">
+  <div class="container">
+    <div class="reveal">
+      <span class="section-label">Trayectoria</span>
+      <h2>Experiencia profesional</h2>
+      <div class="divider divider--left"></div>
+    </div>
+
+    <div class="timeline">
+      <div class="timeline-item reveal">
+        <div class="timeline-label">Sector público</div>
+        <h3>Dirección de Violencia Familiar – Misiones</h3>
+        <p>Intervención directa con víctimas de violencia familiar, trabajando en equipos interdisciplinarios e integrando abordajes jurídicos, psicológicos y sociales para la protección de derechos.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-label">Ministerios provinciales</div>
+        <h3>Ministerio de Desarrollo Social & Derechos Humanos</h3>
+        <p>Atención psicológica y acompañamiento terapéutico en el marco de políticas públicas orientadas a la inclusión social, el bienestar y la restitución de derechos en la provincia de Misiones.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-label">Infancia y familia</div>
+        <h3>Trabajo con niños, adolescentes y familias</h3>
+        <p>Vasta experiencia en la atención de niños y adolescentes en contextos vulnerables, con intervención en situaciones de crisis, violencia, negligencia y dificultades vincular-emocionales.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-label">Academia</div>
+        <h3>Docencia universitaria</h3>
+        <p>Formación de futuros profesionales en el área de psicología, transmitiendo conocimientos teórico-prácticos y promoviendo la ética profesional en el ejercicio clínico.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-label">Trabajo interdisciplinario</div>
+        <h3>Articulación con el campo jurídico</h3>
+        <p>Colaboración activa con profesionales del derecho —abogados y operadores judiciales— en casos que requieren una mirada psicológica integrada a los procesos legales.</p>
+      </div>
+      <div class="timeline-item reveal">
+        <div class="timeline-label">Clínica privada</div>
+        <h3>Atención clínica en consultorios privados</h3>
+        <p>Ejercicio de la psicología clínica en el ámbito privado, con atención individual, familiar y a parejas, desde un encuadre profesional, ético y personalizado.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FORMACIÓN ===== -->
+<section class="section section--alt" id="formacion">
+  <div class="container">
+    <div class="reveal" style="text-align: center;">
+      <span class="section-label">Formación académica</span>
+      <h2>Preparación que se nota</h2>
+      <div class="divider"></div>
+      <p style="max-width: 520px; margin: 20px auto 0; color: var(--text-light);">
+        Mi formación combina el rigor académico con una búsqueda constante de actualización y herramientas que le hacen bien al ser humano.
+      </p>
+    </div>
+
+    <div class="formation-grid stagger">
+      <div class="formation-card">
+        <div class="formation-icon">🎓</div>
+        <div>
+          <h4>Licenciatura en Psicología</h4>
+          <p>Universidad Argentina John F. Kennedy. Título habilitante con matrícula profesional MP 183 en la provincia de Misiones.</p>
+        </div>
+      </div>
+      <div class="formation-card">
+        <div class="formation-icon">👁️</div>
+        <div>
+          <h4>Formación en EMDR</h4>
+          <p>Entrenamiento certificado en Eye Movement Desensitization and Reprocessing para el tratamiento del trauma, la ansiedad y el estrés postraumático.</p>
+        </div>
+      </div>
+      <div class="formation-card">
+        <div class="formation-icon">🌟</div>
+        <div>
+          <h4>Posgrado en Psicoterapia Positiva</h4>
+          <p>Especialización en psicología positiva aplicada a la clínica, el fortalecimiento de recursos personales y la promoción del bienestar.</p>
+        </div>
+      </div>
+      <div class="formation-card">
+        <div class="formation-icon">🧩</div>
+        <div>
+          <h4>Terapias cognitivas</h4>
+          <p>Formación en terapia cognitivo-conductual y enfoques de tercera generación para el abordaje de diversas problemáticas clínicas.</p>
+        </div>
+      </div>
+      <div class="formation-card">
+        <div class="formation-icon">💃</div>
+        <div>
+          <h4>Danza Movimiento Terapia</h4>
+          <p>Entrenamiento en danza terapia como herramienta de trabajo corporal-emocional, integrando el movimiento expresivo al proceso terapéutico.</p>
+        </div>
+      </div>
+      <div class="formation-card">
+        <div class="formation-icon">🧘</div>
+        <div>
+          <h4>Yoga terapéutico</h4>
+          <p>Formación en yoga orientada al trabajo con el sistema nervioso, la regulación emocional y el bienestar integral mente-cuerpo.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CONTACTO ===== -->
+<section class="section" id="contacto">
+  <div class="container">
+    <div class="reveal" style="text-align: center;">
+      <span class="section-label">Consultas y turnos</span>
+      <h2>Ponerse en contacto es el primer paso</h2>
+      <div class="divider"></div>
+      <p style="max-width: 520px; margin: 20px auto 0; color: var(--text-light);">
+        Podés escribirme por el medio que prefieras. Respondo a la brevedad y en un entorno de total confidencialidad.
+      </p>
+    </div>
+
+    <div class="contact-grid">
+      <div class="reveal-left">
+        <h3>Información de contacto</h3>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">📍</div>
+          <div>
+            <h4>Dirección</h4>
+            <p>Alvear 1734, 1º piso (casi Bvard. Buenos Aires)<br>Posadas, Misiones, Argentina</p>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">📞</div>
+          <div>
+            <h4>Teléfono / WhatsApp</h4>
+            <a href="tel:+5493764370629">+549 376 437-0629</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">✉️</div>
+          <div>
+            <h4>Correo electrónico</h4>
+            <a href="mailto:betianapsimisiones@gmail.com">betianapsimisiones@gmail.com</a>
+          </div>
+        </div>
+
+        <div class="contact-item">
+          <div class="contact-item-icon">🕐</div>
+          <div>
+            <h4>Atención</h4>
+            <p>Atención a pacientes de forma privada.<br>Lunes a viernes – con turno previo.</p>
+          </div>
+        </div>
+
+        <div class="contact-wa">
+          <p>¿Preferís escribir directamente? Estoy disponible en WhatsApp</p>
+          <a href="https://wa.me/5493764370629" target="_blank" rel="noopener" class="btn" style="background: rgba(255,255,255,0.2); color: #fff; border: 1.5px solid rgba(255,255,255,0.4); width: 100%; justify-content: center;">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+            Solicitar turno por WhatsApp
+          </a>
+        </div>
+      </div>
+
+      <div class="contact-form reveal-right">
+        <h3>Enviame un mensaje</h3>
+        <form id="contactForm" onsubmit="handleSubmit(event)">
+          <div class="form-row">
+            <div class="form-group">
+              <label for="nombre">Nombre</label>
+              <input type="text" id="nombre" name="nombre" placeholder="Tu nombre completo" required />
+            </div>
+            <div class="form-group">
+              <label for="telefono">Teléfono</label>
+              <input type="tel" id="telefono" name="telefono" placeholder="Tu número de teléfono" />
+            </div>
+          </div>
+          <div class="form-group">
+            <label for="email">Email</label>
+            <input type="email" id="email" name="email" placeholder="tu@email.com" required />
+          </div>
+          <div class="form-group">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Contame brevemente el motivo de tu consulta..." required></textarea>
+          </div>
+          <button type="submit" class="btn btn-primary form-submit">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/></svg>
+            Enviar consulta
+          </button>
+          <p class="form-notice">Tu mensaje será enviado de forma confidencial. Respondo a la brevedad.</p>
+        </form>
+        <div id="formSuccess" style="display:none; text-align:center; padding: 32px 0;">
+          <div style="font-size: 3rem; margin-bottom: 16px;">💛</div>
+          <h3 style="font-family: var(--font-serif); font-size: 1.5rem; color: var(--dark); margin-bottom: 10px;">Mensaje enviado</h3>
+          <p style="color: var(--text-light);">Gracias por escribirme. Me pondré en contacto con vos a la brevedad.</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===== MAPA ===== -->
+<section id="ubicacion" style="padding: 0 0 80px;">
+  <div class="container">
+    <div class="reveal" style="text-align: center; padding-bottom: 40px;">
+      <span class="section-label">Dónde encontrarme</span>
+      <h2>Ubicación del consultorio</h2>
+      <div class="divider"></div>
+    </div>
+    <div class="map-container reveal" style="position: relative; border-radius: var(--radius); overflow: hidden; box-shadow: var(--shadow-lg);">
+      <div class="map-overlay">
+        <div class="map-pin">
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/></svg>
+          Consultorio
+        </div>
+        <h3>Alvear 1734, 1º piso</h3>
+        <p>Casi Bvard. Buenos Aires<br>Posadas, Misiones</p>
+      </div>
+      <iframe
+        class="map-frame"
+        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3562.687!2d-55.8968!3d-27.3669!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x9457bf56f3cc0f09%3A0x0!2sAlvear+1734%2C+Posadas%2C+Misiones!5e0!3m2!1ses!2sar!4v1700000000000!5m2!1ses!2sar"
+        allowfullscreen=""
+        loading="lazy"
+        referrerpolicy="no-referrer-when-downgrade"
+        title="Ubicación del consultorio de la Lic. Carola Betiana Zajaczkowski">
+      </iframe>
+    </div>
+  </div>
+</section>
+
+<!-- ===== CTA FINAL ===== -->
+<section class="cta-section">
+  <div style="position: relative; z-index: 2;">
+    <div class="reveal">
+      <span class="section-label" style="color: var(--gold-light);">Primer paso</span>
+      <h2>Dar el primer paso<br><em>es importante.</em></h2>
+      <div class="cta-divider"></div>
+      <p>Estoy para acompañarte. Cualquiera sea el momento que estés atravesando, hay un lugar seguro para comenzar a transitarlo.</p>
+    </div>
+    <div class="cta-actions reveal" style="transition-delay: 0.2s">
+      <a href="#contacto" class="btn btn-primary">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+        Solicitar turno
+      </a>
+      <a href="https://wa.me/5493764370629" target="_blank" rel="noopener" class="btn btn-whatsapp">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z"/></svg>
+        Contactar por WhatsApp
+      </a>
+      <a href="mailto:betianapsimisiones@gmail.com" class="btn btn-outline-white">
+        <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+        Enviar un email
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- ===== FOOTER ===== -->
+<footer class="footer">
+  <p class="footer-logo">Lic. Carola Betiana Zajaczkowski</p>
+  <p style="margin-bottom: 6px;">Licenciada en Psicología &nbsp;·&nbsp; MP 183 – Misiones</p>
+  <p style="margin-bottom: 16px;">Alvear 1734, 1º piso · Posadas, Misiones · <a href="mailto:betianapsimisiones@gmail.com">betianapsimisiones@gmail.com</a></p>
+  <p style="font-size: 0.75rem; opacity: 0.5;">&copy; 2024 Carola Betiana Zajaczkowski. Todos los derechos reservados.</p>
+</footer>
+
+<!-- ===== SCRIPTS ===== -->
+<script>
+  // --- Navbar scroll effect ---
+  const navbar = document.getElementById('navbar');
+  window.addEventListener('scroll', () => {
+    navbar.classList.toggle('scrolled', window.scrollY > 60);
+  }, { passive: true });
+
+  // --- Hamburger menu ---
+  const hamburger = document.getElementById('hamburger');
+  const mobileNav = document.getElementById('mobileNav');
+  hamburger.addEventListener('click', () => {
+    const open = hamburger.classList.toggle('open');
+    mobileNav.classList.toggle('open', open);
+    hamburger.setAttribute('aria-expanded', open);
+  });
+  function closeMobileNav() {
+    hamburger.classList.remove('open');
+    mobileNav.classList.remove('open');
+    hamburger.setAttribute('aria-expanded', false);
+  }
+  document.addEventListener('click', (e) => {
+    if (!navbar.contains(e.target) && !mobileNav.contains(e.target)) closeMobileNav();
+  });
+
+  // --- Intersection Observer for scroll animations ---
+  const observerOpts = { threshold: 0.12, rootMargin: '0px 0px -40px 0px' };
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, observerOpts);
+
+  document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .stagger').forEach(el => observer.observe(el));
+
+  // --- Contact form handler ---
+  function handleSubmit(e) {
+    e.preventDefault();
+    const form = document.getElementById('contactForm');
+    const nombre   = document.getElementById('nombre').value;
+    const email    = document.getElementById('email').value;
+    const telefono = document.getElementById('telefono').value;
+    const mensaje  = document.getElementById('mensaje').value;
+
+    const subject = encodeURIComponent(`Consulta web – ${nombre}`);
+    const body    = encodeURIComponent(
+      `Hola Carola,\n\nTe escribo desde tu sitio web.\n\nNombre: ${nombre}\nEmail: ${email}\nTeléfono: ${telefono}\n\nMensaje:\n${mensaje}\n\nSaludos.`
+    );
+
+    window.location.href = `mailto:betianapsimisiones@gmail.com?subject=${subject}&body=${body}`;
+
+    setTimeout(() => {
+      form.style.display = 'none';
+      document.getElementById('formSuccess').style.display = 'block';
+    }, 500);
+  }
+
+  // --- Smooth anchor scroll with offset for fixed navbar ---
+  document.querySelectorAll('a[href^="#"]').forEach(link => {
+    link.addEventListener('click', function(e) {
+      const target = document.querySelector(this.getAttribute('href'));
+      if (!target) return;
+      e.preventDefault();
+      const offset = 80;
+      const top = target.getBoundingClientRect().top + window.scrollY - offset;
+      window.scrollTo({ top, behavior: 'smooth' });
+    });
+  });
+</script>
+
+</body>
+</html>
